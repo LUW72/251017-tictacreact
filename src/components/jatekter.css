@@ -1,0 +1,22 @@
+.jatekter {
+    display: grid;
+    grid-template-columns: 20vw 20vw 20vw;
+    grid-template-rows: 20vw 20vw 20vw;
+    gap:1vw;
+    width: 70vw;
+    margin: auto;
+    padding-top: 20px;
+}
+
+.mezo {
+    font-size: 15vw;
+    border: 1px solid black;
+}
+
+
+.jatekAllapot {
+    font-size: 1.2rem;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: center;
+}
